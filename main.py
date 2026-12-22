@@ -4,7 +4,7 @@ from pathlib import Path
 ENTRY = 'Sorry, I answered you in the shower, where I win every argument, and by the time I dried off my perfect reply had already retired.'
 OUTPUT = Path("/output/entry.txt")
 MAX_CHARS = 200
-MUST = ['reply']
+MUST = ['reply', 'shower']
 
 
 def validate(text: str) -> str:

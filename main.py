@@ -17,6 +17,8 @@ def validate(text: str) -> str:
             raise ValueError(f"entry must mention {term}")
     if "http" in text or "#" in text:
         raise ValueError("no URLs or hashtags")
+    if len(text.split()) < 10:
+        raise ValueError('entry too short to land the joke')
     if not text.endswith('.'):
         raise ValueError('entry must end with a full stop')
     if text != text.strip():
